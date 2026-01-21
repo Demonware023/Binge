@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000950;
+    font-family: sans-serif;
+}
+
+h3 {
+    color: aliceblue;
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.topnav {
+    background-color: #000950;
+}
+
+.topnav a {
+    display: inline-block;
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.topnav a.active {
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: aliceblue;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    padding: 10px 20px;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    padding: 15px 16px;
+    background-color: #000950;
+}
+
+form {
+    background-color: #000900;
+    width: 600px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+input {
+    all: unset;
+    font: 18px system-ui;
+    color: aliceblue;
+    height: 100%;
+    width: 100%;
+    padding: 10px 15px;
+}
+
+input::placeholder {
+    color: rgba(240, 248, 255, 0.6);
+}
+
+.thumbnail {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    margin: 0 auto 8px auto;
+    object-fit: cover;
+}
+
+.column {
+    float: left;
+    width: 16.66%;
+    padding: 6px 6px;
+}
+
+.card {
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+    background-color: #000900;
+    overflow: hidden;
+}
+
